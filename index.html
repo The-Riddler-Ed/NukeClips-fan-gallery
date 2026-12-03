@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NukeClips · Fan Art Showcase</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 橘子雨 -->
+<div id="orange-rain"></div>
+
+<!-- 背景配乐：把 Menuet 音频命名为 menuet.mp3 放进 assets 文件夹 -->
+<audio id="bg-music" src="assets/menuet.mp3" loop preload="auto"></audio>
+<button class="music-btn" id="music-btn" title="Toggle music" aria-label="Toggle music">🎵</button>
+
+<!-- 进站弹窗声明 -->
+<div class="modal-overlay" id="disclaimer">
+  <div class="modal-card">
+    <h2 class="modal-title">Before You Enter</h2>
+
+    <p class="modal-text">
+      This is a fan-made project dedicated to <strong>NukeClips</strong>, created by Chinese fans
+      simply because we love his content. Every piece here is a tribute — no profit, no ownership,
+      just genuine affection and a lot of oranges. 🍊
+    </p>
+
+    <p class="modal-text">
+      All artworks belong to the artists who drew them. This site is strictly
+      <strong>non-commercial</strong> and exists only as a fan showcase.
+      Please do not repost or reuse any artwork without the artist's permission.
+    </p>
+
+    <p class="modal-text modal-small">
+      Thank you for stopping by. Enjoy your stay. 💚
+    </p>
+
+    <button class="modal-btn" id="enter-btn">Enter the Gallery</button>
+  </div>
+</div>
+
+<main class="page">
+
+  <!-- 首屏：左 GIF + 右大标题 -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-media">
+        <img class="hero-gif" src="assets/nukeclips.gif" alt="NukeClips">
+        <div class="hero-fallback">
+          <span class="fallback-big">GIF</span>
+          <span class="fallback-small">put your gif at<br>assets/nukeclips.gif</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <p class="hero-eyebrow">BY CHINESE FANS · 中国粉丝同人二创作品展示</p>
+      <h1 class="hero-title">NukeClips<br>Fan Art<br>Showcase</h1>
+      <p class="hero-sub">Scroll down to meet the artists behind every piece.</p>
+      <div class="scroll-hint">↓</div>
+    </div>
+  </section>
+
+  <!-- 画师列表：一排两个 -->
+  <section class="artists" id="artists">
+    <h2 class="section-title">Our Artists</h2>
+    <p class="section-sub">Click a name to view their works.</p>
+
+    <div class="artist-grid">
+
+      <a class="artist-card" href="artists/artist-01.html">
+        <div class="avatar-wrap">
+          <img class="avatar" src="assets/avatars/avatar-01.png" alt="Artist 1">
+        </div>
+        <div class="artist-info">
+          <span class="artist-name" data-name="Artist One">Artist One</span>
+        </div>
+      </a>
+
+      <a class="artist-card" href="artists/artist-02.html">
+        <div class="avatar-wrap">
+          <img class="avatar" src="assets/avatars/avatar-02.png" alt="Artist 2">
+        </div>
+        <div class="artist-info">
+          <span class="artist-name" data-name="Artist Two">Artist Two</span>
+        </div>
+      </a>
+
+      <a class="artist-card" href="artists/artist-03.html">
+        <div class="avatar-wrap">
+          <img class="avatar" src="assets/avatars/avatar-03.png" alt="Artist 3">
+        </div>
+        <div class="artist-info">
+          <span class="artist-name" data-name="Artist Three">Artist Three</span>
+        </div>
+      </a>
+
+      <a class="artist-card" href="artists/artist-04.html">
+        <div class="avatar-wrap">
+          <img class="avatar" src="assets/avatars/avatar-04.png" alt="Artist 4">
+        </div>
+        <div class="artist-info">
+          <span class="artist-name" data-name="Artist Four">Artist Four</span>
+        </div>
+      </a>
+
+      <!-- 复制上面任意一个 <a class="artist-card"> 整块，改链接和名字即可新增画师 -->
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>A fan project for NukeClips · Made with love by Chinese fans 🍊</p>
+    <p class="footer-small">All artworks © their respective artists. Non-commercial fan showcase only.</p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
