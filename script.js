@@ -14,7 +14,7 @@ const ARTISTS = [
     {
         id: 'artist-01',
         name: 'Asuka',
-        avatar: 'assets/avatars/asuka-avatar.jpg',
+        avatar: 'assets/avatars/asuka-avatars.jpg',
         works: [
             'assets/works/asuka-01.png',
             'assets/works/asuka-04.gif',
