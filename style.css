@@ -477,22 +477,195 @@ body.modal-open {
     opacity: 0.8;
 }
 
+/* 作品区：瀑布流，几张图都能自动排，不会裁切、不会变形 */
 .art-gallery {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
+    column-count: 2;
+    column-gap: 30px;
     margin-bottom: 54px;
 }
 
-.art-gallery img {
+.art-item {
+    display: block;
     width: 100%;
-    min-height: 240px;
-    object-fit: cover;
+    padding: 0;
+    margin: 0 0 30px;
+    border: none;
+    background: none;
+    cursor: zoom-in;
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+    page-break-inside: avoid;
+    font-family: inherit;
+    text-align: left;
+    transition: transform 0.25s ease;
+}
+
+.art-item:hover {
+    transform: translateY(-4px);
+}
+
+.art-item img {
+    width: 100%;
+    height: auto;
     display: block;
     border-radius: 18px;
     border: 4px solid #ffffff;
     box-shadow: 0 12px 30px rgba(120, 170, 95, 0.28);
     background: var(--green-soft);
+}
+
+.art-caption {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    color: var(--orange-text);
+    opacity: 0.85;
+}
+
+/* ============ Meme 区 ============ */
+.meme-section {
+    margin-bottom: 54px;
+}
+
+.meme-title {
+    font-size: 1.5rem;
+    color: var(--orange);
+    text-shadow: 0 2px 0 rgba(255, 255, 255, 0.85);
+    margin-bottom: 22px;
+    letter-spacing: 1px;
+}
+
+.meme-wall {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    align-items: flex-start;
+}
+
+.meme-card {
+    width: 360px;
+    max-width: 100%;
+    padding: 16px 18px 18px;
+    background: var(--white-soft);
+    border: 3px solid var(--green-line);
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(140, 190, 115, 0.22);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.meme-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--orange);
+}
+
+.meme-label {
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    color: var(--orange-text);
+    margin-bottom: 12px;
+    opacity: 0.9;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.meme-card audio,
+.meme-card video {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+    background: var(--green-soft);
+}
+
+.meme-card video {
+    max-height: 420px;
+    object-fit: contain;
+}
+
+.meme-card img {
+    height: 190px;
+    width: auto;
+    max-width: 100%;
+    display: block;
+    border-radius: 14px;
+    border: 3px solid #ffffff;
+    box-shadow: 0 8px 20px rgba(120, 170, 95, 0.28);
+    background: var(--green-soft);
+    cursor: zoom-in;
+    margin: 0 auto;
+}
+
+/* ============ 放大查看 ============ */
+body.lightbox-open {
+    overflow: hidden;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(46, 60, 40, 0.82);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    padding: 60px 90px;
+    animation: lbFade 0.25s ease;
+}
+
+@keyframes lbFade {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+.lb-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.lb-btn {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 3px solid var(--orange);
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--orange-text);
+    font-size: 1.8rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.lb-btn:hover {
+    background: #fff;
+    transform: scale(1.06);
+}
+
+.lb-close {
+    top: 26px;
+    right: 26px;
+    font-size: 1.6rem;
+}
+
+.lb-prev {
+    left: 26px;
+    top: 50%;
+    margin-top: -26px;
+}
+
+.lb-next {
+    right: 26px;
+    top: 50%;
+    margin-top: -26px;
 }
 
 .message-box {

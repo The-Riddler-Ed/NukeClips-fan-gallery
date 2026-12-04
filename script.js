@@ -1,26 +1,37 @@
 /* ==================================================================
-   画师数据：以后加人、改名字、换图，只改这里就够了
+   画师数据：加人、改名字、换图，只改这一块就够了
    ------------------------------------------------------------------
-   id      : 网址里用的编号，用 artist-01、artist-02 这种格式，别用中文
-   name    : 显示在卡片和详情页上的名字
-   avatar  : 头像路径
-   works   : 作品图路径数组，几张写几个；空的就显示占位方块
-   message : 老师寄语，可以写中文，换行用 \n
+   id      : 网址编号，用 artist-01 这种格式，别用中文
+   name    : 显示的名字，中文英文都行
+   avatar  : 老师 lofter 头像路径
+   works   : 作品数组。图片、GIF 都放这里，数量随便几张；留空显示占位框
+             每一项可以只写路径字符串，也可以写 { src, caption } 带说明文字
+   memes   : 整活区数组，支持 mp3 / mp4 / 图片，排在 Memes & Chaos 区；留空则整块隐藏
+   message : 老师寄语，中文英文都行，换行用 \n
 ================================================================== */
 
 const ARTISTS = [
     {
         id: 'artist-01',
-        name: 'Artist One',
-        avatar: 'assets/avatars/avatar-01.png',
-        works: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist One'
+        name: 'Asuka',
+        avatar: '',
+        works: [
+            'assets/works/asuka-01.png',
+            'assets/works/asuka-02.png',
+            'assets/works/asuka-03.gif',
+            'assets/works/asuka-04.gif'
+        ],
+        memes: [
+            "assets/meme/asuka.mp4",
+        ],
+        message: 'I love watching your videos. Your stories are so entertaining and the animation is incredible. You absolutely deserve a bigger audience, and I really hope you keep making videos. We all love you!\n\n— Asuka'
     },
     {
         id: 'artist-02',
         name: 'Artist Two',
         avatar: 'assets/avatars/avatar-02.png',
         works: [],
+        memes: [],
         message: 'The artist\'s message will appear here.\n\n— Artist Two'
     },
     {
@@ -28,6 +39,7 @@ const ARTISTS = [
         name: 'Artist Three',
         avatar: 'assets/avatars/avatar-03.png',
         works: [],
+        memes: [],
         message: 'The artist\'s message will appear here.\n\n— Artist Three'
     },
     {
@@ -35,6 +47,7 @@ const ARTISTS = [
         name: 'Artist Four',
         avatar: 'assets/avatars/avatar-04.png',
         works: [],
+        memes: [],
         message: 'The artist\'s message will appear here.\n\n— Artist Four'
     }
 ];
@@ -161,10 +174,8 @@ function renderArtistGrid() {
         const wrap = document.createElement('div');
         wrap.className = 'avatar-wrap';
 
-        const img = document.createElement('img');
-        img.className = 'avatar';
-        img.alt = artist.name;
-        img.addEventListener('error', () => {
+        // 头像没给之前，直接显示名字首字母
+        const showLetter = () => {
             img.style.display = 'none';
             if (!wrap.querySelector('.avatar-letter')) {
                 const span = document.createElement('span');
@@ -172,9 +183,18 @@ function renderArtistGrid() {
                 span.textContent = firstLetter(artist.name);
                 wrap.appendChild(span);
             }
-        });
-        img.src = artist.avatar;
-        if (img.complete && img.naturalWidth === 0) img.onerror();
+        };
+
+        const img = document.createElement('img');
+        img.className = 'avatar';
+        img.alt = artist.name;
+        img.addEventListener('error', showLetter);
+
+        if (artist.avatar) {
+            img.src = artist.avatar;
+        } else {
+            showLetter();
+        }
 
         wrap.appendChild(img);
 
@@ -206,27 +226,32 @@ function renderArtistView(artist) {
     message.textContent = artist.message;
 
     // 头像
-    if (letter) letter.style.display = 'none';
-    avatar.style.display = 'block';
-    avatar.alt = artist.name;
-    avatar.onerror = () => {
+    const showLetter = () => {
         avatar.style.display = 'none';
         if (letter) {
             letter.textContent = firstLetter(artist.name);
             letter.style.display = 'flex';
         }
     };
-    avatar.src = artist.avatar;
-    if (avatar.complete && avatar.naturalWidth === 0) avatar.onerror();
 
-    // 作品网格
+    if (letter) letter.style.display = 'none';
+    avatar.style.display = 'block';
+    avatar.alt = artist.name;
+    avatar.onerror = showLetter;
+
+    if (artist.avatar) {
+        avatar.src = artist.avatar;
+    } else {
+        avatar.removeAttribute('src');
+        showLetter();
+    }
+
+    // 作品区：瀑布流，图片/GIF 都行，几张都行
     gallery.innerHTML = '';
-    if (artist.works && artist.works.length) {
-        artist.works.forEach(src => {
-            const img = document.createElement('img');
-            img.src = src;
-            img.alt = 'Fan art by ' + artist.name;
-            gallery.appendChild(img);
+    const works = normalizeList(artist.works);
+    if (works.length) {
+        works.forEach((item, i) => {
+            gallery.appendChild(buildArtItem(item, artist, works, i));
         });
     } else {
         for (let i = 0; i < 4; i++) {
@@ -236,6 +261,189 @@ function renderArtistView(artist) {
             gallery.appendChild(ph);
         }
     }
+
+    // Meme 区：图片、mp3、mp4 都能放，没有就整块隐藏
+    const memeSection = document.getElementById('meme-section');
+    const memeWall = document.getElementById('artist-memes');
+    memeWall.innerHTML = '';
+    const memes = normalizeList(artist.memes);
+    const imageMemes = memes.filter(m => !isAudio(m.src) && !isVideo(m.src));
+
+    if (memes.length) {
+        memeSection.classList.remove('hidden');
+        memes.forEach(item => {
+            memeWall.appendChild(buildMemeCard(item, artist, imageMemes));
+        });
+    } else {
+        memeSection.classList.add('hidden');
+    }
+}
+
+/* 判断文件类型 */
+function isVideo(src) {
+    return /\.(mp4|webm|mov|m4v)$/i.test(src);
+}
+
+function isAudio(src) {
+    return /\.(mp3|wav|ogg|m4a|aac)$/i.test(src);
+}
+
+/* 一条 meme：图片走放大、音频走播放器、视频走播放器 */
+function buildMemeCard(item, artist, imageMemes) {
+    const card = document.createElement('div');
+    card.className = 'meme-card';
+
+    const label = document.createElement('div');
+    label.className = 'meme-label';
+
+    if (isVideo(item.src) || isAudio(item.src)) {
+        const kind = isVideo(item.src) ? '🎬 ' : '🎧 ';
+        label.textContent = kind + (item.caption || 'Meme');
+        card.appendChild(label);
+
+        const media = document.createElement(isVideo(item.src) ? 'video' : 'audio');
+        media.controls = true;
+        media.preload = 'none';
+        if (media.tagName === 'VIDEO') {
+            media.playsInline = true;
+            media.setAttribute('playsinline', '');
+        }
+        media.src = item.src;
+
+        // 播 meme 时让背景乐先让位，播完自动接上
+        media.addEventListener('play', duckBackgroundMusic);
+        media.addEventListener('ended', restoreBackgroundMusic);
+        media.addEventListener('pause', restoreBackgroundMusic);
+
+        card.appendChild(media);
+    } else {
+        const img = document.createElement('img');
+        img.src = item.src;
+        img.alt = item.caption || ('Meme by ' + artist.name);
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.addEventListener('click', () => openLightbox(imageMemes, imageMemes.indexOf(item)));
+        card.appendChild(img);
+    }
+
+    return card;
+}
+
+/* 背景乐临时让位 */
+let bgWasPlaying = false;
+
+function duckBackgroundMusic() {
+    const bg = document.getElementById('bg-music');
+    if (!bg) return;
+    if (!bg.paused) {
+        bgWasPlaying = true;
+        bg.pause();
+    }
+}
+
+function restoreBackgroundMusic() {
+    const bg = document.getElementById('bg-music');
+    if (!bg) return;
+    if (bgWasPlaying) {
+        bgWasPlaying = false;
+        bg.play().catch(() => {});
+    }
+}
+
+/* 把 ["a.png", {src:"b.gif", caption:"hi"}] 统一成对象数组 */
+function normalizeList(list) {
+    if (!list || !list.length) return [];
+    return list.map(item => {
+        if (typeof item === 'string') return { src: item, caption: '' };
+        return { src: item.src, caption: item.caption || '' };
+    });
+}
+
+function buildArtItem(item, artist, list, index) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'art-item';
+
+    const img = document.createElement('img');
+    img.src = item.src;
+    img.alt = item.caption || ('Fan art by ' + artist.name);
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    btn.appendChild(img);
+
+    if (item.caption) {
+        const cap = document.createElement('span');
+        cap.className = 'art-caption';
+        cap.textContent = item.caption;
+        btn.appendChild(cap);
+    }
+
+    btn.addEventListener('click', () => openLightbox(list, index));
+    return btn;
+}
+
+/* ================= 放大查看 ================= */
+let lightboxList = [];
+let lightboxIndex = 0;
+
+function openLightbox(list, index) {
+    lightboxList = list;
+    lightboxIndex = index;
+    const lb = document.getElementById('lightbox');
+    if (!lb) return;
+    lb.classList.remove('hidden');
+    document.body.classList.add('lightbox-open');
+    updateLightbox();
+}
+
+function updateLightbox() {
+    const item = lightboxList[lightboxIndex];
+    if (!item) return;
+
+    const img = document.getElementById('lb-img');
+    img.src = item.src;
+    img.alt = item.caption || '';
+
+    const multi = lightboxList.length > 1;
+    ['lb-prev', 'lb-next'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.style.display = multi ? 'flex' : 'none';
+    });
+}
+
+function stepLightbox(delta) {
+    if (!lightboxList.length) return;
+    lightboxIndex = (lightboxIndex + delta + lightboxList.length) % lightboxList.length;
+    updateLightbox();
+}
+
+function closeLightbox() {
+    const lb = document.getElementById('lightbox');
+    if (!lb) return;
+    lb.classList.add('hidden');
+    document.body.classList.remove('lightbox-open');
+    document.getElementById('lb-img').src = '';
+}
+
+function setupLightbox() {
+    const lb = document.getElementById('lightbox');
+    if (!lb) return;
+
+    document.getElementById('lb-close').addEventListener('click', closeLightbox);
+    document.getElementById('lb-prev').addEventListener('click', () => stepLightbox(-1));
+    document.getElementById('lb-next').addEventListener('click', () => stepLightbox(1));
+
+    // 点空白处关闭
+    lb.addEventListener('click', e => {
+        if (e.target === lb) closeLightbox();
+    });
+
+    document.addEventListener('keydown', e => {
+        if (lb.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') stepLightbox(-1);
+        if (e.key === 'ArrowRight') stepLightbox(1);
+    });
 }
 
 /* ================= 路由：靠地址栏 # 号切换视图 ================= */
@@ -269,6 +477,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setupHeroFallback();
     setupMusic();
     renderArtistGrid();
+    setupLightbox();
     route();                              // 支持直接打开 #artist-02 这种链接
     window.addEventListener('hashchange', route);
 });
