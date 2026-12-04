@@ -22,7 +22,7 @@ const ARTISTS = [
             'assets/works/asuka-04.gif'
         ],
         memes: [
-            "assets/meme/asuka.mp4",
+            "assets/memes/asuka.mp4",
         ],
         message: 'I love watching your videos. Your stories are so entertaining and the animation is incredible. You absolutely deserve a bigger audience, and I really hope you keep making videos. We all love you!\n\n— Asuka'
     },
