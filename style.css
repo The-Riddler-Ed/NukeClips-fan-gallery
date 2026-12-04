@@ -333,6 +333,33 @@ body.modal-open {
     font-size: 2rem;
     font-weight: 800;
     color: var(--orange);
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+/* 视图切换用 */
+.hidden {
+    display: none !important;
+}
+
+/* 作品占位方块 */
+.art-placeholder {
+    min-height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    border: 3px dashed var(--green-line);
+    background: rgba(255, 255, 255, 0.45);
+}
+
+.art-placeholder span {
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    color: var(--orange-text);
+    opacity: 0.6;
 }
 
 .artist-info {
