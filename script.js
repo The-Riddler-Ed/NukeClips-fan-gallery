@@ -48,7 +48,7 @@ const ARTISTS = [
             'assets/works/melon-14.jpg'
         ],
         memes: [],
-        message: 'Kindclip, your videos are awesome!\nI'm so glad I got to see all your creations this year.🥺❤️\nHope you keep being nice to this tricky Verity in 2027!👍👍\nI'll stick around to support you and make fanart!🥰💕\n\n— Melon'
+        message: "Kindclip, your videos are awesome!\nI'm so glad I got to see all your creations this year.🥺❤️\nHope you keep being nice to this tricky Verity in 2027!👍👍\nI'll stick around to support you and make fanart!🥰💕\n\n— Melon"
     },
     {
         id: 'artist-03',
@@ -56,7 +56,8 @@ const ARTISTS = [
         avatar: 'assets/avatars/avatar-03.png',
         works: [],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Three'
+        message: 'The artist\'s message will appear here.\n\n— Artist Four'
+    
     },
     {
         id: 'artist-04',
