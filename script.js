@@ -29,11 +29,26 @@ const ARTISTS = [
     },
     {
         id: 'artist-02',
-        name: 'Artist Two',
-        avatar: 'assets/avatars/avatar-02.png',
-        works: [],
+        name: 'Melon',
+        avatar: 'assets/avatars/melon-avatars.jpg',
+        works: [
+            'assets/works/melon-01.jpg',
+            'assets/works/melon-02.jpg',
+            'assets/works/melon-03.jpg',
+            'assets/works/melon-04.jpg',
+            'assets/works/melon-05.jpg',
+            'assets/works/melon-06.jpg',
+            'assets/works/melon-07.jpg',
+            'assets/works/melon-08.jpg',
+            'assets/works/melon-09.jpg',
+            'assets/works/melon-10.jpg',
+            'assets/works/melon-11.jpg',
+            'assets/works/melon-12.jpg',
+            'assets/works/melon-13.jpg',
+            'assets/works/melon-14.jpg'
+        ],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Two'
+        message: 'Kindclip, your videos are awesome!\nI'm so glad I got to see all your creations this year.🥺❤️\nHope you keep being nice to this tricky Verity in 2027!👍👍\nI'll stick around to support you and make fanart!🥰💕\n\n— Melon'
     },
     {
         id: 'artist-03',
