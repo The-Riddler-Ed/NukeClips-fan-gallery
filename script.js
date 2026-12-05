@@ -75,11 +75,17 @@ const ARTISTS = [
     },
     {
         id: 'artist-04',
-        name: 'Artist Four',
-        avatar: 'assets/avatars/avatar-04.png',
-        works: [],
-        memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Four'
+        name: '执笔',
+        avatar: 'assets/avatars/zhibi-avatars.jpg',
+        works: [
+            'assets/works/zhibi-01.png',
+            'assets/works/zhibi-03.png',
+            'assets/works/zhibi-02.png'
+        ],
+        memes: [
+            'assets/memes/zhibi.mp4'
+        ],
+        message: 'Thank you so much for your videos—they bring a lot of joy to your Chinese fans. These videos let me temporarily set aside my anxiety amid my busy studies and laugh from the bottom of my heart. I look forward to more great videos from you. Wishing you all the best! ❤️❤️❤️\n\n— 执笔'
     },
     {
         id: 'artist-05',
