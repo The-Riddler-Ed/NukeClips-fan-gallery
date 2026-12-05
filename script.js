@@ -22,7 +22,7 @@ const ARTISTS = [
             'assets/works/asuka-04.gif',
             'assets/works/asuka-05.jpg',
             'assets/works/asuka-06.png',
-            'assets/works/asuka-07.png'
+            'assets/words/asuka-07.png'
         ],
         memes: [
             "assets/memes/asuka.mp4",
@@ -54,12 +54,24 @@ const ARTISTS = [
     },
     {
         id: 'artist-03',
-        name: 'Artist Three',
-        avatar: 'assets/avatars/avatar-03.png',
-        works: [],
-        memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Four'
-    
+        name: '制冷空调(Theorist)',
+        avatar: 'assets/avatars/zhilengkongtiao-avatars.jpg',
+        works: [
+            'assets/works/zhilengkongtiao-01.jpg',
+            'assets/works/zhilengkongtiao-02.jpg',
+            'assets/works/zhilengkongtiao-03.jpg',
+            'assets/works/zhilengkongtiao-04.gif',
+            'assets/works/zhilengkongtiao-05.gif'
+        ],
+        memes: [
+            "assets/memes/zhilengkongtiao01.mp4",
+            "assets/memes/zhilengkongtiao02.mp4",
+            "assets/memes/zhilengkongtiao03.mp4",
+            "assets/memes/zhilengkongtiao04.mp4",
+            "assets/memes/zhilengkongtiao05.mp4",
+            "assets/memes/zhilengkongtiao06.mp4"
+        ],
+        message: "I have been doing secondary creations of the Nuke series for four months! Over this long period, there are many feelings I want to express about Nuke. This is my first time liking a YouTuber so much, and it's also my first attempt to create a series of plot analysis and theoretical videos. Nuke's videos are really great! I hope Nuke will continue to improve and will always support Nuke! (I used machine translation, so the words might sound strange. Sorry.)\n\n— 制冷空调(Theorist)",
     },
     {
         id: 'artist-04',
@@ -68,6 +80,14 @@ const ARTISTS = [
         works: [],
         memes: [],
         message: 'The artist\'s message will appear here.\n\n— Artist Four'
+    },
+    {
+        id: 'artist-05',
+        name: 'Artist Five',
+        avatar: 'assets/avatars/avatar-05.png',
+        works: [],
+        memes: [],
+        message: 'The artist\'s message will appear here.\n\n— Artist Five'
     }
 ];
 
