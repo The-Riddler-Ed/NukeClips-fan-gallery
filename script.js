@@ -116,6 +116,60 @@ const ARTISTS = [
         memes: [],
         message: 'I really love nukeclips\' videos, I always laugh so much! Also, I hope nuke and pama will mess with verity more in the future, I really love watching you three together!\n\n— 音灵QAQ'
     },
+    {
+        id: 'artist-07',
+        name: 'Nicotine3673',
+        avatar: 'assets/avatars/nicotine3673-avatars.jpg',
+        works: [
+            'assets/works/nicotine3673-01.jpg',
+            'assets/works/nicotine3673-02.jpg'
+        ],
+        memes: [
+            'assets/memes/nicotine367301.mp4',
+            'assets/memes/nicotine367302.mp4'
+        ],
+        message: 'Я так счастлив! Я здесь, прямо сейчас я словно обезьяна, привязанная к ракете, и надеюсь, что ударная волна от полёта в космос не превратит мои конечности в кучу грязи. Я чуть c ума не сошёл, рисуя всё это! B космосе y меня не хватит кислорода! Ааааааааааааааааааа!\n\n— Nicotine3673'
+    },
+    {
+        id: 'artist-08',
+        name: 'K-baby',
+        avatar: 'assets/avatars/k-baby-avatars.jpg',
+        works: [
+            'assets/works/k-baby-01.jpg',
+            'assets/works/k-baby-02.jpg',
+            'assets/works/k-baby-03.jpg',
+            'assets/works/k-baby-04.jpg',
+            'assets/works/k-baby-05.jpg',
+            'assets/works/k-baby-06.jpg',
+            'assets/works/k-baby-07.jpg',
+            'assets/works/k-baby-08.jpg',
+            'assets/works/k-baby-09.jpg',
+            'assets/works/k-baby-10.jpg',
+            'assets/works/k-baby-11.jpg',
+            'assets/works/k-baby-12.jpg',
+            'assets/works/k-baby-13.jpg',
+            'assets/works/k-baby-14.jpg',
+            'assets/works/k-baby-15.jpg'
+        ],
+        memes: [],
+        message: 'Hi, Nuke. The greatest architect, the funniest kindclips. I love your videos, and wishing you happiness every day.\n\n— K-baby'
+    },
+    {
+        id: 'artist-09',
+        name: 'Artist Nine',
+        avatar: 'assets/avatars/avatar-09.png',
+        works: [],
+        memes: [],
+        message: 'The artist\'s message will appear here.\n\n— Artist Nine'
+    },
+    {
+        id: 'artist-10',
+        name: 'Artist Ten',
+        avatar: 'assets/avatars/avatar-10.png',
+        works: [],
+        memes: [],
+        message: 'The artist\'s message will appear here.\n\n— Artist Ten'
+    }
 ];
 
 /* ================= 橘子雨 ================= */
