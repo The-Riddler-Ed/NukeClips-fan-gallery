@@ -149,7 +149,9 @@ const ARTISTS = [
             'assets/works/k-baby-12.jpg',
             'assets/works/k-baby-13.jpg',
             'assets/works/k-baby-14.jpg',
-            'assets/works/k-baby-15.jpg'
+            'assets/works/k-baby-15.jpg',
+            'assets/works/k-baby-16.jpg',
+            'assets/works/k-baby-17.jpg'
         ],
         memes: [],
         message: 'Hi, Nuke. The greatest architect, the funniest kindclips. I love your videos, and wishing you happiness every day.\n\n— K-baby'
