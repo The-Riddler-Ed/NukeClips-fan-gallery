@@ -105,12 +105,17 @@ const ARTISTS = [
     },
     {
         id: 'artist-06',
-        name: 'Artist Six',
-        avatar: 'assets/avatars/avatar-06.png',
-        works: [],
+        name: '音灵QAQ',
+        avatar: 'assets/avatars/yinlingqaq-avatars.jpg',
+        works: [
+            'assets/works/yinlingqaq-01.jpg',
+            'assets/works/yinlingqaq-02.jpg',
+            'assets/works/yinlingqaq-03.jpg',
+            'assets/works/yinlingqaq-04.jpg'
+        ],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Six'
-    }
+        message: 'I really love nukeclips\' videos, I always laugh so much! Also, I hope nuke and pama will mess with verity more in the future, I really love watching you three together!\n\n— 音灵QAQ'
+    },
 ];
 
 /* ================= 橘子雨 ================= */
