@@ -88,12 +88,42 @@ const ARTISTS = [
         message: 'Thank you so much for your videos—they bring a lot of joy to your Chinese fans. These videos let me temporarily set aside my anxiety amid my busy studies and laugh from the bottom of my heart. I look forward to more great videos from you. Wishing you all the best! ❤️❤️❤️\n\n— 执笔'
     },
     {
+        id: 'artist-04',
+        name: '执笔',
+        avatar: 'assets/avatars/zhibi-avatars.jpg',
+        works: [
+            'assets/works/zhibi-01.png',
+            'assets/works/zhibi-03.png',
+            'assets/works/zhibi-02.png'
+        ],
+        memes: [
+            'assets/memes/zhibi.mp4'
+        ],
+        message: 'Thank you so much for your videos—they bring a lot of joy to your Chinese fans. These videos let me temporarily set aside my anxiety amid my busy studies and laugh from the bottom of my heart. I look forward to more great videos from you. Wishing you all the best! ❤️❤️❤️\n\n— 执笔'
+    },
+    {
         id: 'artist-05',
-        name: 'Artist Five',
-        avatar: 'assets/avatars/avatar-05.png',
+        name: 'FlanderFreak',
+        avatar: 'assets/avatars/flanderfreak-avatars.jpg',
+        works: [
+            'assets/works/flanderfreak-01.gif',
+            'assets/works/flanderfreak-02.gif',
+            'assets/works/flanderfreak-03.jpg',
+            'assets/works/flanderfreak-04.jpg',
+            'assets/works/flanderfreak-05.jpg',
+            'assets/works/flanderfreak-06.jpg',
+            'assets/works/flanderfreak-07.jpg'
+        ],
+        memes: [],
+        message: 'We all love you ^3^!\n\n— FlanderFreak'
+    },
+    {
+        id: 'artist-06',
+        name: 'Artist Six',
+        avatar: 'assets/avatars/avatar-06.png',
         works: [],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Five'
+        message: 'The artist\'s message will appear here.\n\n— Artist Six'
     }
 ];
 
