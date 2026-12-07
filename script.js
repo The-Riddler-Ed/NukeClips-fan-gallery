@@ -122,7 +122,9 @@ const ARTISTS = [
         avatar: 'assets/avatars/nicotine3673-avatars.jpg',
         works: [
             'assets/works/nicotine3673-01.jpg',
-            'assets/works/nicotine3673-02.jpg'
+            'assets/works/nicotine3673-02.jpg',
+            'assets/works/nicotine3673-03.jpg',
+            'assets/works/nicotine3673-04.jpg'
         ],
         memes: [
             'assets/memes/nicotine367301.mp4',
@@ -152,6 +154,7 @@ const ARTISTS = [
             'assets/works/k-baby-15.jpg',
             'assets/works/k-baby-16.jpg',
             'assets/works/k-baby-17.jpg'
+            
         ],
         memes: [],
         message: 'Hi, Nuke. The greatest architect, the funniest kindclips. I love your videos, and wishing you happiness every day.\n\n— K-baby'
@@ -159,18 +162,43 @@ const ARTISTS = [
     {
         id: 'artist-09',
         name: 'Artist Nine',
-        avatar: 'assets/avatars/avatar-09.png',
-        works: [],
+        avatar: 'assets/avatars/chen-avatars.jpg',
+        works: [
+            'assets/works/chen-01.jpg',
+            'assets/works/chen-02.jpg'
+        ],
         memes: [],
         message: 'The artist\'s message will appear here.\n\n— Artist Nine'
     },
     {
         id: 'artist-10',
-        name: 'Artist Ten',
-        avatar: 'assets/avatars/avatar-10.png',
+        name: '死人不在棺材',
+        avatar: 'assets/avatars/siren-avatars.jpg',
+        works: [
+            'assets/works/siren-01.jpg'
+        ],
+        memes: [
+            'assets/memes/siren01.mp4',
+            'assets/memes/siren02.mp4',
+            'assets/memes/siren03.mp4'
+        ],
+        message: 'nukeclips最高です!比べものにならない存在です!\n\n— 死人不在棺材'
+    },
+    {
+        id: 'artist-11',
+        name: 'Artist Eleven',
+        avatar: 'assets/avatars/avatar-11.png',
         works: [],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Ten'
+        message: 'The artist\'s message will appear here.\n\n— Artist Eleven'
+    },
+    {
+        id: 'artist-12',
+        name: 'Artist Twelve',
+        avatar: 'assets/avatars/avatar-12.png',
+        works: [],
+        memes: [],
+        message: 'The artist\'s message will appear here.\n\n— Artist Twelve'
     }
 ];
 
