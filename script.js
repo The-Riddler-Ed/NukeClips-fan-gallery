@@ -168,7 +168,7 @@ const ARTISTS = [
             'assets/works/chen-02.jpg'
         ],
         memes: [],
-        message: 'Happy every day! We will always support you!\n\n— Artist Nine'
+        message: 'Happy every day! We will always support you!\n\n— Streamer.4th(辰)'
     },
     {
         id: 'artist-10',
