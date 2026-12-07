@@ -161,14 +161,14 @@ const ARTISTS = [
     },
     {
         id: 'artist-09',
-        name: 'Artist Nine',
+        name: 'Streamer.4th(辰)',
         avatar: 'assets/avatars/chen-avatars.jpg',
         works: [
             'assets/works/chen-01.jpg',
             'assets/works/chen-02.jpg'
         ],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Nine'
+        message: 'Happy every day! We will always support you!\n\n— Artist Nine'
     },
     {
         id: 'artist-10',
