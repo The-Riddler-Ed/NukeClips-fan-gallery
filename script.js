@@ -70,7 +70,8 @@ const ARTISTS = [
             "assets/memes/zhilengkongtiao03.mp4",
             "assets/memes/zhilengkongtiao04.mp4",
             "assets/memes/zhilengkongtiao05.mp4",
-            "assets/memes/zhilengkongtiao06.mp4"
+            "assets/memes/zhilengkongtiao06.mp4",
+            "assets/memes/zhilengkongtiao07.mp4"
         ],
         message: "I have been doing secondary creations of the Nuke series for four months! Over this long period, there are many feelings I want to express about Nuke. This is my first time liking a YouTuber so much, and it's also my first attempt to create a series of plot analysis and theoretical videos. Nuke's videos are really great! I hope Nuke will continue to improve and will always support Nuke! (I used machine translation, so the words might sound strange. Sorry.)\n\n— 制冷空调(Theorist)",
     },
