@@ -124,7 +124,8 @@ const ARTISTS = [
             'assets/works/nicotine3673-01.jpg',
             'assets/works/nicotine3673-02.jpg',
             'assets/works/nicotine3673-03.jpg',
-            'assets/works/nicotine3673-04.jpg'
+            'assets/works/nicotine3673-04.jpg',
+            'assets/works/nicotine3673-05.jpg'
         ],
         memes: [
             'assets/memes/nicotine367301.mp4',
@@ -186,19 +187,53 @@ const ARTISTS = [
     },
     {
         id: 'artist-11',
-        name: 'Artist Eleven',
-        avatar: 'assets/avatars/avatar-11.png',
-        works: [],
+        name: '海洋生物糜',
+        avatar: 'assets/avatars/haiyangshengwumi-avatars.jpg',
+        works: [
+            'assets/works/haiyangshengwumi-01.jpg',
+            'assets/works/haiyangshengwumi-02.jpg',
+            'assets/works/haiyangshengwumi-03.jpg',
+            'assets/works/haiyangshengwumi-04.jpg'
+            
+        ],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Eleven'
+        message: 'I hope the kind nuke is happy every day! May life go well🥹💗\n\n— 海洋生物糜'
     },
     {
         id: 'artist-12',
-        name: 'Artist Twelve',
+        name: '诺海',
         avatar: 'assets/avatars/avatar-12.png',
+        works: [
+            'assets/works/nuohai-01.jpg',
+            'assets/works/nuohai-02.jpg'
+            
+        ],
+        memes: [],
+        message: 'The artist\'s message will appear here.\n\n— 诺海'
+    },
+    {
+        id: 'artist-13',
+        name: 'Artist Thirteen',
+        avatar: 'assets/avatars/avatar-13.png',
         works: [],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Twelve'
+        message: 'The artist\'s message will appear here.\n\n— Artist Thirteen'
+    },
+    {
+        id: 'artist-14',
+        name: 'Artist Fourteen',
+        avatar: 'assets/avatars/avatar-14.png',
+        works: [],
+        memes: [],
+        message: 'The artist\'s message will appear here.\n\n— Artist Fourteen'
+    },
+    {
+        id: 'artist-15',
+        name: 'Artist Fifteen',
+        avatar: 'assets/avatars/avatar-15.png',
+        works: [],
+        memes: [],
+        message: 'The artist\'s message will appear here.\n\n— Artist Fifteen'
     }
 ];
 
