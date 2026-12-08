@@ -213,11 +213,16 @@ const ARTISTS = [
     },
     {
         id: 'artist-13',
-        name: 'Artist Thirteen',
-        avatar: 'assets/avatars/avatar-13.png',
-        works: [],
+        name: '末地烛',
+        avatar: 'assets/avatars/modizhu-avatars.png',
+        works: [
+            'assets/works/modizhu-01.png',
+            'assets/works/modizhu-02.png',
+            'assets/works/modizhu-03.png',
+            'assets/works/modizhu-04.png'
+        ],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Thirteen'
+        message: 'Nuke is full of wisdom. Nuke is like life itself. Every human being makes mistakes, but Nuke does not. Nuke’s art is supreme, and Nuke’s aesthetic vision is boundless. Every word and gesture of Nuke reveals kindness and wisdom. Nuke will be praised by the world forever. Nuke, I love you.\n\n— 末地烛'
     },
     {
         id: 'artist-14',
