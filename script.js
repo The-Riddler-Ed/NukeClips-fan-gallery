@@ -61,7 +61,8 @@ const ARTISTS = [
             'assets/works/zhilengkongtiao-02.jpg',
             'assets/works/zhilengkongtiao-03.jpg',
             'assets/works/zhilengkongtiao-04.gif',
-            'assets/works/zhilengkongtiao-05.gif'
+            'assets/works/zhilengkongtiao-05.gif',
+            'assets/works/zhilengkongtiao-06.jpg'
         ],
         memes: [
             "assets/memes/zhilengkongtiao01.mp4",
@@ -219,7 +220,9 @@ const ARTISTS = [
             'assets/works/modizhu-01.png',
             'assets/works/modizhu-02.png',
             'assets/works/modizhu-03.png',
-            'assets/works/modizhu-04.png'
+            'assets/works/modizhu-04.png',
+            'assets/works/modizhu-05.png'
+            
         ],
         memes: [],
         message: 'Nuke is full of wisdom. Nuke is like life itself. Every human being makes mistakes, but Nuke does not. Nuke’s art is supreme, and Nuke’s aesthetic vision is boundless. Every word and gesture of Nuke reveals kindness and wisdom. Nuke will be praised by the world forever. Nuke, I love you.\n\n— 末地烛'
