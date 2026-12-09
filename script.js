@@ -203,15 +203,16 @@ const ARTISTS = [
     },
     {
         id: 'artist-12',
-        name: '诺海',
-        avatar: 'assets/avatars/avatar-12.png',
+        name: '诺海nuohai',
+        avatar: 'assets/avatars/nuohai-avatars.jpg',
         works: [
             'assets/works/nuohai-01.jpg',
-            'assets/works/nuohai-02.jpg'
+            'assets/works/nuohai-02.jpg',
+            'assets/works/nuohai-03.jpg'
             
         ],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— 诺海'
+        message: 'The artist\'s message will appear here.\n\n— 诺海nuohai'
     },
     {
         id: 'artist-13',
