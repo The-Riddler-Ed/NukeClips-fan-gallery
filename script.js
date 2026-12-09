@@ -22,7 +22,8 @@ const ARTISTS = [
             'assets/works/asuka-04.gif',
             'assets/works/asuka-05.jpg',
             'assets/works/asuka-06.png',
-            'assets/works/asuka-07.png'
+            'assets/works/asuka-07.png',
+            'assets/works/asuka-08.png'
         ],
         memes: [
             "assets/memes/asuka.mp4",
