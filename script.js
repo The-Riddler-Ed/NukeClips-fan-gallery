@@ -233,19 +233,13 @@ const ARTISTS = [
     },
     {
         id: 'artist-14',
-        name: 'Artist Fourteen',
-        avatar: 'assets/avatars/avatar-14.png',
-        works: [],
+        name: 'ArtisTodd',
+        avatar: 'assets/avatars/todd-avatars.jpg',
+        works: [
+            'assets/works/todd-01.jpg'
+        ],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Fourteen'
-    },
-    {
-        id: 'artist-15',
-        name: 'Artist Fifteen',
-        avatar: 'assets/avatars/avatar-15.png',
-        works: [],
-        memes: [],
-        message: 'The artist\'s message will appear here.\n\n— Artist Fifteen'
+        message: 'why verity so ugly😭\n\n— ArtisTodd'
     }
 ];
 
