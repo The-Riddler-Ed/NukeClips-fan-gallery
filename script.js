@@ -158,7 +158,12 @@ const ARTISTS = [
             'assets/works/k-baby-14.jpg',
             'assets/works/k-baby-15.jpg',
             'assets/works/k-baby-16.jpg',
-            'assets/works/k-baby-17.jpg'
+            'assets/works/k-baby-17.jpg',
+            'assets/works/k-baby-18.jpg',
+            'assets/works/k-baby-19.jpg',
+            'assets/works/k-baby-20.jpg',
+            'assets/works/k-baby-21.jpg',
+            'assets/works/k-baby-22.jpg'
             
         ],
         memes: [],
