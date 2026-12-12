@@ -240,6 +240,22 @@ const ARTISTS = [
         ],
         memes: [],
         message: 'why verity so ugly😭\n\n— ArtisTodd'
+    },
+    {
+        id: 'artist-15',
+        name: 'Fallingcat',
+        avatar: 'assets/avatars/fc-avatars.jpg',
+        works: [
+            'assets/works/fc-01.png',
+            'assets/works/fc-02.png',
+            'assets/works/fc-03.png',
+            'assets/works/fc-04.png'
+            
+            
+
+        ],
+        memes: [],
+        message: 'Keep showing off your violent tendencies and architectural skills. I like watching you destroy things👍👍👍\n\n— Fallingcat'
     }
 ];
 
