@@ -175,7 +175,9 @@ const ARTISTS = [
         avatar: 'assets/avatars/chen-avatars.jpg',
         works: [
             'assets/works/chen-01.jpg',
-            'assets/works/chen-02.jpg'
+            'assets/works/chen-02.jpg',
+            'assets/works/chen-03.jpg',
+            'assets/works/chen-04.jpg'
         ],
         memes: [],
         message: 'Happy every day! We will always support you!\n\n— Streamer.4th(辰)'
