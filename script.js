@@ -215,7 +215,9 @@ const ARTISTS = [
         works: [
             'assets/works/nuohai-01.jpg',
             'assets/works/nuohai-02.jpg',
-            'assets/works/nuohai-03.jpg'
+            'assets/works/nuohai-03.jpg',
+            'assets/works/nuohai-04.gif',
+            'assets/works/nuohai-05.gif'
             
         ],
         memes: [],
