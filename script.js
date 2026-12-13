@@ -221,7 +221,7 @@ const ARTISTS = [
             
         ],
         memes: [],
-        message: 'The artist\'s message will appear here.\n\n— 诺海nuohai'
+        message: 'I really like your video!Nuke!!!!!❤️ When you make a video every time, I would be very excited! Your video make me so happy!🥰 Your video with verity is my favorite. Last, wish you a Merry 🌹✨ Christmas!✨🌹\n\n— 诺海nuohai'
     },
     {
         id: 'artist-13',
@@ -236,7 +236,7 @@ const ARTISTS = [
             
         ],
         memes: [],
-        message: 'Nuke is full of wisdom. Nuke is like life itself. Every human being makes mistakes, but Nuke does not. Nuke’s art is supreme, and Nuke’s aesthetic vision is boundless. Every word and gesture of Nuke reveals kindness and wisdom. Nuke will be praised by the world forever. Nuke, I love you.\n\n— 末地烛'
+        message: "Nuke is full of wisdom. Nuke is like life itself. Every human being makes mistakes, but Nuke does not. Nuke's art is supreme, and Nuke's aesthetic vision is boundless. Every word and gesture of Nuke reveals kindness and wisdom. Nuke will be praised by the world forever. Nuke, I love you.\n\n— 末地烛"
     },
     {
         id: 'artist-14',
@@ -263,6 +263,35 @@ const ARTISTS = [
         ],
         memes: [],
         message: 'Keep showing off your violent tendencies and architectural skills. I like watching you destroy things👍👍👍\n\n— Fallingcat'
+    },
+    {
+        id: 'artist-16',
+        name: 'Mr.Forgettable',
+        avatar: 'assets/avatars/forgettable-avatars.jpg',
+        works: [
+            'assets/works/forgettable-01.jpg'
+        ],
+        memes: [],
+        message: 'I think your work is very interesting; I really like it!I hope you pay attention to your health while creating.In any case, we will always support you.We love you!\n\n— Mr.Forgettable'
+    },
+    {
+        id: 'artist-17',
+        name: '归零',
+        avatar: 'assets/avatars/guiling-avatars.png',
+        works: [
+            'assets/works/guiling-01.png',
+            'assets/works/guiling-02.png',
+            'assets/works/guiling-03.png',
+            'assets/works/guiling-04.png',
+            'assets/works/guiling-05.png',
+            'assets/works/guiling-06.png',
+            'assets/works/guiling-07.png',
+            'assets/works/guiling-08.png',
+            'assets/works/guiling-09.png',
+            'assets/works/guiling-10.png'
+        ],
+        memes: [],
+        message: "Hey NukeClips! I'm so glad you get to see this message, and I'm really happy to take part in this event ^∀^ My English grades are absolutely terrible, so I used machine translation (Hmm, I hope it won't affect your viewing experience). I love you so much!! The way you talk is so entertaining, haha, and you have such a strong, unique personal style ww. Your builds are also really deep and meaningful. On the topic: what is true philosophy? When will you come to Bilibili? My friends and I really want to watch your videos sooner! I'll keep working hard to draw more and better pictures! Go for it, Nuke! We'll always support you!! Everything for NukeClips!!!\n\n(I thought about it for such a long time and still decided to go with this version ww. Even if there's something I want to add later, I won't be able to, haha :)\n\n— 归零"
     }
 ];
 
