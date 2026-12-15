@@ -294,6 +294,17 @@ const ARTISTS = [
         ],
         memes: [],
         message: "Hey NukeClips! I'm so glad you get to see this message, and I'm really happy to take part in this event ^∀^ My English grades are absolutely terrible, so I used machine translation (Hmm, I hope it won't affect your viewing experience). I love you so much!! The way you talk is so entertaining, haha, and you have such a strong, unique personal style ww. Your builds are also really deep and meaningful. On the topic: what is true philosophy? When will you come to Bilibili? My friends and I really want to watch your videos sooner! I'll keep working hard to draw more and better pictures! Go for it, Nuke! We'll always support you!! Everything for NukeClips!!!\n\n(I thought about it for such a long time and still decided to go with this version ww. Even if there's something I want to add later, I won't be able to, haha :)\n\n— 归零"
+    },
+    {
+        id: 'artist-18',
+        name: 'to',
+        avatar: 'assets/avatars/to-avatars.jpg',
+        works: [
+            'assets/works/to-01.png',
+            'assets/works/to-02.png'
+        ],
+        memes: [],
+        message: 'Happy everyday!\n\n— to'
     }
 ];
 
